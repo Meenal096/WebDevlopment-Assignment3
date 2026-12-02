@@ -1,0 +1,85 @@
+/* Background and general styling */
+
+body {
+    background-color: #e8edf5;
+    font-family: Arial, sans-serif;
+    color: #222222;
+    text-align: center;
+    margin: 30px;
+}
+
+/* Main heading */
+
+h1 {
+    color: #17365d;
+    font-size: 32px;
+}
+
+/* Subheadings */
+
+h2 {
+    color: #24527a;
+    margin-top: 25px;
+}
+
+/* Paragraphs */
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Photograph */
+
+img {
+    width: 180px;
+    height: 180px;
+    border: 4px solid #24527a;
+    border-radius: 10px;
+}
+
+/* College link */
+
+a {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Lists */
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+    line-height: 1.8;
+}
+
+/* Timetable */
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 75%;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Table borders and padding */
+
+th, td {
+    border: 2px solid #17365d;
+    padding: 12px;
+}
+
+th {
+    background-color: #24527a;
+    color: white;
+}
+
+td {
+    background-color: white;
+}

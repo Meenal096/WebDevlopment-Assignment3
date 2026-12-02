@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #26384a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        /* Inline display */
+        nav a {
+            display: inline;
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: #a9d6e5;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        /* Class selector and Box Model */
+        .profile-card {
+            width: 500px;
+            height: 620px;
+            background-color: white;
+            padding: 25px;
+            border: 3px solid #26384a;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        .profile-card img {
+            width: 150px;
+            height: 150px;
+            border: 2px solid #26384a;
+            border-radius: 50%;
+        }
+
+        /* ID selector */
+        #student-name {
+            color: #26384a;
+            font-size: 25px;
+        }
+
+        .course {
+            color: #405d72;
+            font-size: 18px;
+        }
+
+        /* Block display */
+        .description {
+            display: block;
+            background-color: #e8eef2;
+            padding: 10px;
+            margin: 15px 0;
+        }
+
+        /* Inline-block display */
+        .skills li {
+            display: inline-block;
+            background-color: #dce6ed;
+            border: 1px solid #26384a;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        /* Inline display */
+        .important {
+            display: inline;
+            color: #b3541e;
+            font-weight: bold;
+        }
+
+        .goals {
+            text-align: left;
+        }
+
+        footer {
+            background-color: #26384a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Student Profile</h1>
+
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#skills">Skills</a>
+            <a href="#goals">Career Goals</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="profile" class="profile-card">
+
+            <!-- Student Image -->
+            <img src="profile.jpeg"
+                 alt="Student profile photo"
+                 width="150"
+                 height="150"
+                 title="Student Profile Photo">
+
+            <h2 id="student-name">Meenal</h2>
+
+            <p class="course">
+                B.Tech CSE - Cybersecurity
+            </p>
+
+            <p class="description">
+                I am a first-year Computer Science Engineering student.
+                I am interested in programming, web development and
+                cybersecurity. I am learning new technical skills and
+                improving my knowledge through different projects.
+            </p>
+
+            <p>
+                My main interest is
+                <span class="important">Cybersecurity</span>
+                and technology.
+            </p>
+
+
+            <section id="skills">
+
+                <h3>My Skills</h3>
+
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Python</li>
+                    <li>Problem Solving</li>
+                </ul>
+
+            </section>
+
+
+            <section id="goals" class="goals">
+
+                <h3>My Career Goals</h3>
+
+                <ol>
+                    <li>Learn programming properly</li>
+                    <li>Improve my web development skills</li>
+                    <li>Learn cybersecurity concepts</li>
+                    <li>Build useful projects</li>
+                </ol>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Student Profile Web Page</p>
+    </footer>
+
+</body>
+</html>
